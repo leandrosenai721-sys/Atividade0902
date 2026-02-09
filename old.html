@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-comerce</title>
+</head>
+<body>
+    <header>
+        <h1>Minha Loja Digital</h1>
+        <link rel="stylesheet" href="style">
+    </header>
+    
+</body>
+
+<main>
+    <div class="quadrado"></div>
+    <article class="produto">
+        <h2>Tênis Tech SENAI</h2>
+        <p>Preço produto: R$ <span id="preco-base">200</span></p>
+        <p>Frete R$23,00 </p>
+        <hr>
+        <h3>produto sem frete: R$ <span id="preco-final1">0</span></h3>
+        <h3>produto com frete: R$ <span id="preco-final2">0</span></h3>
+    </article>
+</main>
+<script>
+    const precoBase = 200;
+    const desconto = 23;
+
+    const valorDesconto = precoBase * desconto;
+    const precoFinal1 = precoBase;
+    const precoFinal2 = precoBase + desconto;
+
+    document.getElementById('preco-final1').innerText = precoFinal1;
+    document.getElementById('preco-final2').innerText = precoFinal2;
+</script>
+
+
+
+</html>
